@@ -75,3 +75,12 @@ curl http://localhost:5007/health
 ```
 http://localhost:5007/api
 ```
+
+## Assumptions & Limitations
+
+- No Authentication: No user authentication or multi-user support
+- No Offline Support: Requires active connection to backend
+- Basic Validation: Client-side validation only
+- Fixed API URL: API URL must be configured before build
+- No Search/Filter: Cannot filter TODOs by status or text
+- No Sorting Options: Always sorted by creation date

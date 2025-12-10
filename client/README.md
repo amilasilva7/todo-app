@@ -116,3 +116,13 @@ VITE_API_URL=http://localhost:5000/api
 ```bash
 VITE_API_URL=https://api.production.com/api
 ```
+
+## Assumptions & Limitation
+
+- API Contract: Frontend expects specific REST endpoints for all CRUD operations.
+- Backend Handles Logic: All business logic (validation, pagination, filtering) is server-side.
+- Limited Search & Sort: Can filter by status only; no text search or multi-criteria sorting.
+- Basic Error Handling: Shows generic error messages without details.
+- No User-Specific Data: All users see the same todo list (no auth).
+- No Optimistic UI: UI waits for server response before updating.
+- Low Performance: Needs caching and query optimizations.
