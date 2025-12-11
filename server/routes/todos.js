@@ -65,6 +65,13 @@ router.post('/', async (req, res) => {
       });
     }
 
+    if (!description || description.trim() === '') {
+      return res.status(400).json({
+        success: false,
+        message: 'Description is required'
+      });
+    }
+
     const newTodo = new Todo({
       title: title.trim(),
       description: description ? description.trim() : null,
